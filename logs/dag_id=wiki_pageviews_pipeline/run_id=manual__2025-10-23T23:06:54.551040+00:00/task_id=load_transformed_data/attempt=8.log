@@ -1,0 +1,5 @@
+{"timestamp":"2025-10-24T08:36:05.989552Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-10-24T08:36:05.992088Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/pageviews_etl.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-24T08:36:07.831907Z","level":"info","event":"File /opt/airflow/transformed_data/pageviews.parquet exists, loading...","logger":"task.stdout"}
+{"timestamp":"2025-10-24T08:36:08.261855Z","level":"info","event":"SUCCESS: 236 rows loaded to analytics.pageviews.","logger":"task.stdout"}
+{"timestamp":"2025-10-24T08:36:08.264938Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}
