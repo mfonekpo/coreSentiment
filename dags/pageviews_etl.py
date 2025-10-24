@@ -35,7 +35,8 @@ def unzip_data():
 
 @dag(
     dag_id="wiki_pageviews_pipeline",
-    schedule=None,
+    schedule="@once",
+    catchup=False,
     default_args={
         "retries":1,
         "retry_delay":pendulum.duration(minutes=3)
